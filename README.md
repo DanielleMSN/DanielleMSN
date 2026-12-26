@@ -1,16 +1,25 @@
-## Hi there 👋
+Olá, sou a Danielle!
 
-<!--
-**DanielleMSN/DanielleMSN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Programação e Sistemas de Informação e utilizo este espaço para partilhar projetos, experiências e conhecimentos adquiridos ao longo do meu percurso académico.
 
-Here are some ideas to get you started:
+Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Estudante do 12.º ano de Programação e Sistemas de Informação.
+* A desenvolver projetos individuais e académicos.
+* Interessada em desenvolvimento de software e criação de soluções digitais.
+* Em constante aprendizagem e evolução.
+
+Tecnologias
+
+* HTML, CSS e JavaScript
+* PHP e MySQL
+* Python e Java
+* SQLite
+* Git e GitHub
+
+Projetos
+
+* HelpMyCar – Aplicação de gestão e acompanhamento de veículos.
+* GlowBeauty – Sistema de gestão desenvolvido em Python.
+
+Aprender na prática, desenvolver competências e construir o meu percurso profissional.
